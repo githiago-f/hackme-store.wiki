@@ -15,7 +15,7 @@ This is usefull if the field appears to be formatted. Usually this kind of field
 
 ### Automated
 
-Fell free to add here the [BeEF](https://www.kali.org/tools/beef-xss/) use for this problem.
+Feel free to add here the [BeEF](https://www.kali.org/tools/beef-xss/) use for this problem.
 
 
 ## How to fix it?
