@@ -1,3 +1,5 @@
+Vulnerabilities are listed at [Vulnerabilities Page](https://github.com/githiago-f/sql-injection/wiki/Vulnerabilities)
+
 Documentation that you should view before working with this project:
 
 ## Building an expert in NodeJS
