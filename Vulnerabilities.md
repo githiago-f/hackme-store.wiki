@@ -4,6 +4,7 @@ and explore more about the [kali linux tools](https://www.kali.org/tools/).
 
 - [SQLi](https://github.com/githiago-f/sql-injection/wiki/SQLi)
 - [XSS](https://github.com/githiago-f/sql-injection/wiki/XSS)
+- [Secret exposed](https://github.com/githiago-f/sql-injection/wiki/Secrets-exposed-on-repositories)
 
 [TODO]
 - Broken access/authentication (use ACL implemention)
