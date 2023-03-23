@@ -13,7 +13,7 @@ Documentation that you should view before working with this project:
 ## Template engine (pugjs)
 - [Pugs are weird, but they look good...](https://pugjs.org/api/getting-started.html)
 - [Define some attributes if needed](https://pugjs.org/language/attributes.html)
-- [DO NOT LOOK THIS](https://pugjs.org/language/filters.html)
+- [Filters](https://pugjs.org/language/filters.html)
 - [Include components](https://pugjs.org/language/includes.html)
 - [Do not write things twice!](https://pugjs.org/language/inheritance.html)
 
