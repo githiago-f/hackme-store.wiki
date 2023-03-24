@@ -12,7 +12,7 @@ that will help you to defend your applications against attacks:
 - [Boolean-based blind test](https://beaglesecurity.com/blog/vulnerability/boolean-based-blind-sql-injection.html)
 - [SQLi Cheat-Sheet](https://www.invicti.com/blog/web-security/sql-injection-cheat-sheet)
 
-Simple demonstration of the error: `?product=") OR "1"="1" OR "1" like ("`
+Simple demonstration of the error: `?product=")%20OR%201=1%20%23`
 
 ### SQLMap
 [Kali tools - SQLMap](https://www.kali.org/tools/sqlmap/)
