@@ -6,6 +6,8 @@ Quebrar senhas simples com [Hydra](https://www.kali.org/tools/hydra/). Isso pode
 
 > 💡 Não informar se um e-mail existe no sistema pode tornar mais dificil a vida do atacante: ele não sabe se errou senha ou e-mail de acesso.
 
+Use algoritmos de encriptação "pesados" para evitar brute-force (veja [referencia](https://security.stackexchange.com/questions/52461/how-weak-is-md5-as-a-password-hashing-function))
+
 ## Todo list:
 
 - [ ] Explicar como funciona o Hydra
