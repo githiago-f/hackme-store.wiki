@@ -29,4 +29,6 @@ Documentation that you should view before working with this project:
 - [Initialize the database with data (Seed)](https://knexjs.org/guide/migrations.html#seed-cli)
 - [Connection file of this project](https://github.com/githiago-f/sql-injection/blob/master/infra/db/connection.js)
 
+## Kali linux
+- [Kali tools](https://github.com/githiago-f/sql-injection/wiki/Kali-Tools)
 
