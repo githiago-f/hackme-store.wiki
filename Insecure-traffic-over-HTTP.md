@@ -9,6 +9,11 @@ mensagens entre cliente e servidor.
 
 Pesquisar e utilizar ferramenta que possa facilitar para um hacker na rede acessar os pacotes destinados ao IP da aplicação.
 
+- [ARP Spoofing](https://en.wikipedia.org/wiki/ARP_spoofing)
+- [Wireshark](https://www.kali.org/tools/wireshark/)
+- [ARPwatch](https://www.kali.org/tools/arpwatch/)
+- [ARPing](https://www.kali.org/tools/arping/)
+
 ### Como corrigir?
 
 Utilizar `node:https` como servidor https para o projeto.
