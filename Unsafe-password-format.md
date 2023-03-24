@@ -2,6 +2,7 @@
 
 Quebrar senhas simples com [Hydra](https://www.kali.org/tools/hydra/). Isso pode servir como uma forma de demonstrar porque devemos usar senhas fortes e melhorar nossa politica de segurança na plataforma.
 
+
 > 💡 Adicionar tempo à validação da senha (mesmo em caso de erro) vai aumentar o tempo necessário para "brute force".
 
 > 💡 Não informar se um e-mail existe no sistema pode tornar mais dificil a vida do atacante: ele não sabe se errou senha ou e-mail de acesso.
