@@ -1,4 +1,5 @@
 - [Kali Tools](https://www.kali.org/tools/)
+- [Burpsuit](https://www.kali.org/tools/burpsuite/)
 - [Masscan](https://www.kali.org/tools/masscan/)
 - [Metasploit](https://www.kali.org/tools/metasploit-framework/)
 - [Wifite](https://www.kali.org/tools/wifite/)
