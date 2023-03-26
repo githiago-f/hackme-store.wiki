@@ -2,7 +2,7 @@ This application is not encrypted. Take advantage of this by accessing private d
 
 ## 🖱️ Hands-on idea
 
-### DUMP data
+### 📓 Explore: DUMP data
 
 Use sqlmap to dump user and credit card tables.
 
