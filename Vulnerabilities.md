@@ -7,6 +7,7 @@ and explore more about the [kali linux tools](https://www.kali.org/tools/).
 - [Secret exposed](https://github.com/githiago-f/sql-injection/wiki/Secrets-exposed-on-repositories)
 - [Unsecure http traffic of information](https://github.com/githiago-f/sql-injection/wiki/Insecure-traffic-over-HTTP)
 - [Unsafe password format](https://github.com/githiago-f/sql-injection/wiki/Unsafe-password-format)
+- [Cookies vulnerability](https://github.com/githiago-f/sql-injection/wiki/Cookies-vulnerable)
 
 ## TODO
 - Broken access/authentication
