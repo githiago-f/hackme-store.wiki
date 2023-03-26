@@ -1,15 +1,13 @@
-## Ideia para LAB em aula
+## 🖱️ Hands on
 
-Quebrar senhas simples com [Hydra](https://www.kali.org/tools/hydra/). Isso pode servir como uma forma de demonstrar porque devemos usar senhas fortes e melhorar nossa politica de segurança na plataforma.
+### Explain how Hydra works
 
+Crack simple passwords with [Hydra](https://www.kali.org/tools/hydra/). This can serve as a way to demonstrate why we should use strong passwords and improve our platform security policy.
 
-> 💡 Adicionar tempo à validação da senha (mesmo em caso de erro) vai aumentar o tempo necessário para "brute force".
+### Improve security policy file so devs know how to resolve this
 
-> 💡 Não informar se um e-mail existe no sistema pode tornar mais dificil a vida do atacante: ele não sabe se errou senha ou e-mail de acesso.
+> 💡 Adding time to password validation (even in the event of an error) will increase the time needed to brute force.
 
-Use algoritmos de encriptação "pesados" para evitar brute-force (veja [referencia](https://security.stackexchange.com/questions/52461/how-weak-is-md5-as-a-password-hashing-function))
+> 💡 Not informing whether an e-mail exists in the system can make the attacker's life more difficult: he does not know if he has entered a wrong password or e-mail.
 
-## Todo list:
-
-- [ ] Explicar como funciona o Hydra
-- [ ] Melhorar o arquivo de politica de segurança para que os devs saibam como resolver isso
+Use "heavy" encryption algorithms to avoid brute-force (see [reference](https://security.stackexchange.com/questions/52461/how-weak-is-md5-as-a-password-hashing-function)).
