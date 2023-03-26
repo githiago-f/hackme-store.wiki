@@ -1,3 +1,5 @@
+## Mapped Vulnerabilities
+
 This project has a set of vulnerabilities on the master branch. 
 These are intentional, and will be used to study more about security breaches
 and explore more about the [kali linux tools](https://www.kali.org/tools/).
@@ -8,9 +10,9 @@ and explore more about the [kali linux tools](https://www.kali.org/tools/).
 - [Unsecure http traffic of information](https://github.com/githiago-f/sql-injection/wiki/Insecure-traffic-over-HTTP)
 - [Unsafe password format](https://github.com/githiago-f/sql-injection/wiki/Unsafe-password-format)
 - [Cookies vulnerability](https://github.com/githiago-f/sql-injection/wiki/Cookies-vulnerable)
+- [Broken access/authentication](https://github.com/githiago-f/sql-injection/wiki/Broken-access-authentication)
 
 ## TODO
-- Broken access/authentication
 - DDoS (any tool)
 - Scan for Buffer overflow with [BED](https://www.kali.org/tools/bed/)
 - Lack of encription
