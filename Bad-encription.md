@@ -1,13 +1,13 @@
-Essa aplicação não possui encriptação. Tire proveito disso acessando dados privados (utilize outras invasões possiveis como base).
+This application is not encrypted. Take advantage of this by accessing private data (use other possible intrusions as a base).
 
-## Ideia de LAB
+## 🖱️ Hands-on idea
 
-### Dump de usuários e senhas ou cartões de credito
+### DUMP data
 
-Utilize o sqlmap para obter um dump das tabelas de usuários e cartões de credito.
+Use sqlmap to dump user and credit card tables.
 
-### Utilizar node:crypto
+### 🧷 Solve it with `node:crypto`
 
-Utilize algum algoritmo de encriptação para encriptar os dados de usuário, senhas, cartões e até mesmo pedidos.
+Use some encryption algorithm to encrypt user data, passwords, cards and even requests (with HTTPS for example).
 
-> 💡 Mantenha as chaves seguras.
+> 💡 Keep secrets safe. [Take a look at this vulnerability](https://github.com/githiago-f/sql-injection/wiki/Secrets-exposed-on-repositories)
