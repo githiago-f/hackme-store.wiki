@@ -12,7 +12,7 @@ and explore more about the [kali linux tools](https://www.kali.org/tools/).
 - [Cookies vulnerability](https://github.com/githiago-f/sql-injection/wiki/Cookies-vulnerable)
 - [Broken access/authentication](https://github.com/githiago-f/sql-injection/wiki/Broken-access-authentication)
 - [Lack of encription](https://github.com/githiago-f/sql-injection/wiki/Bad-encription)
-- Scan for Buffer overflow with [BED](https://www.kali.org/tools/bed/)
 
 ## TODO
 - DDoS (any tool)
+- Scan for Buffer overflow with [BED](https://www.kali.org/tools/bed/)
