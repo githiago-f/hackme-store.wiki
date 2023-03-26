@@ -41,7 +41,7 @@ $ sqlmap -u "http://localhost:8080/products?sortBy=1" -D <db_name> -T <table_nam
 $ sqlmap -u "http://localhost:8080/products?sortBy=1" -D <db_name> -T <table_name> --dump
 ```
 
-## 💡 LAB idea
+## 🖱️ Hands on
 
 Test the sqlmap script with POST endpoints with
 
