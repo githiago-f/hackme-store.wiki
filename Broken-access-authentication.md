@@ -1,4 +1,4 @@
-Our application has no access validation. There are some pages that are not listed, but they don't have any authorization validation. It means that anyone can access and modify resources that don't belong to them.
+Our application has no access validation. There are some pages that are not listed (take a look at [this wiki article](https://github.com/githiago-f/sql-injection/wiki/Web-crawler-or-%22Spider%22)), but they don't have any authorization validation. It means that anyone can access and modify resources that don't belong to them.
 
 ## 🖱️ Hands on
 
