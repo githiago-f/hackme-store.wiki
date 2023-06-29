@@ -5,7 +5,6 @@ Vulnerabilities are listed at [Vulnerabilities Page](https://github.com/githiago
 ### Presentations
 
 - [SQL Injection (Slides)](https://docs.google.com/presentation/d/17J101YrjrjM2cjnFTW-69drKOGQ1iYtzs5w88ffW114/edit?usp=sharing)
-- Videos
   - [SQLi (Part 1)](https://youtu.be/BoasMmHbaZ4)
 - [Exploratory (Slides)](https://docs.google.com/presentation/d/1eyC3ifQ-_eKbtemLH9SDpfue8QhfsHf6gLsNsJvmTbA/edit?usp=sharing)
   - [Exp. (Part 1)](https://youtu.be/i6SfKozBWBA)
