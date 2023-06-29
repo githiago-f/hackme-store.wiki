@@ -1,4 +1,12 @@
+# About the tests of this project
+
 Vulnerabilities are listed at [Vulnerabilities Page](https://github.com/githiago-f/sql-injection/wiki/Vulnerabilities)
+
+### Presentations
+
+- [SQL Injection (Slides)](https://docs.google.com/presentation/d/17J101YrjrjM2cjnFTW-69drKOGQ1iYtzs5w88ffW114/edit?usp=sharing)
+- [XSS (Slides)](https://docs.google.com/presentation/d/1DaE-sqtHlm7M4d751cRBHSDDHPb-OhKoHXRAbiK1wEI/edit?usp=sharing)
+- [Exploratory (Slides)](https://docs.google.com/presentation/d/1eyC3ifQ-_eKbtemLH9SDpfue8QhfsHf6gLsNsJvmTbA/edit?usp=sharing)
 
 Documentation that you should view before working with this project:
 
