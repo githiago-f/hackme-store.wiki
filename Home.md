@@ -5,8 +5,11 @@ Vulnerabilities are listed at [Vulnerabilities Page](https://github.com/githiago
 ### Presentations
 
 - [SQL Injection (Slides)](https://docs.google.com/presentation/d/17J101YrjrjM2cjnFTW-69drKOGQ1iYtzs5w88ffW114/edit?usp=sharing)
-- [XSS (Slides)](https://docs.google.com/presentation/d/1DaE-sqtHlm7M4d751cRBHSDDHPb-OhKoHXRAbiK1wEI/edit?usp=sharing)
+- Videos
+  - [SQLi (Part 1)](https://youtu.be/BoasMmHbaZ4)
 - [Exploratory (Slides)](https://docs.google.com/presentation/d/1eyC3ifQ-_eKbtemLH9SDpfue8QhfsHf6gLsNsJvmTbA/edit?usp=sharing)
+  - [Exp. (Part 1)](https://youtu.be/i6SfKozBWBA)
+- [XSS (Slides) WIP](https://docs.google.com/presentation/d/1DaE-sqtHlm7M4d751cRBHSDDHPb-OhKoHXRAbiK1wEI/edit?usp=sharing)
 
 Documentation that you should view before working with this project:
 
